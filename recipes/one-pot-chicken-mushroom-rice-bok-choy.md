@@ -1,5 +1,5 @@
 ---
-title: Aroma Chicken Rice with Mushrooms and Bok Choy
+title: One-Pot Chicken, Mushroom, Rice, and Bok Choy
 status: keeper
 servings: 2
 equipment:
@@ -16,7 +16,7 @@ tags:
   - rice-cooker
 ---
 
-# Aroma Chicken Rice with Mushrooms and Bok Choy
+# One-Pot Chicken, Mushroom, Rice, and Bok Choy
 
 A savory one-pot chicken and jasmine rice dinner adapted for the Aroma Professional Plus. The bok choy stems cook with the chicken while the leaves steam at the end, so both parts keep the right texture.
 

@@ -17,6 +17,7 @@ If the recipe has not been cooked, was not liked, or has not received final appr
 
 - Start from `templates/recipe-template.md`.
 - Use a short, descriptive, lowercase filename with hyphens.
+- Start a title with `One-Pot` only when the entire recipe is cooked in one device. Keep the specific device name in the recipe metadata and equipment field instead of leading with it in the title. Do not use `One-Pot` when the recipe requires multiple cooking devices.
 - Set `status: keeper`; files under `recipes/` must not use experimental or draft statuses.
 - Record the date actually cooked in `YYYY-MM-DD` format.
 - Preserve exact quantities, servings, equipment, appliance programs, temperatures, and timings when known.
