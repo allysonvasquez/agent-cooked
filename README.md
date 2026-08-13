@@ -31,6 +31,7 @@ I was doing this often enough that the *really* good recipes kept getting lost i
 agent-cooked/
 ├── README.md
 ├── AGENTS.md
+├── PREFERENCES.md
 ├── recipes/
 ├── templates/
 │   └── recipe-template.md
