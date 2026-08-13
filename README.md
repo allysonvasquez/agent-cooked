@@ -21,9 +21,9 @@ I was doing this often enough that the *really* good recipes kept getting lost i
 
 ## Recipes
 
-| Recipe                                                                                   | Equipment               | Servings | Status |
-| ---------------------------------------------------------------------------------------- | ----------------------- | -------- | ------ |
-| [Aroma Chicken Rice with Mushrooms and Bok Choy](recipes/aroma-chicken-rice-bok-choy.md) | Aroma Professional Plus | 2        | Keeper |
+| Recipe                                                                                                       | Equipment               | Servings | Status |
+| ------------------------------------------------------------------------------------------------------------ | ----------------------- | -------- | ------ |
+| [One-Pot Chicken, Mushroom, Rice, and Bok Choy](recipes/one-pot-chicken-mushroom-rice-bok-choy.md) | Aroma Professional Plus | 2        | Keeper |
 
 ## Repository map
 
